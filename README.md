@@ -24,3 +24,5 @@ YMH219 Nesne Tabanlı Programlama dersi için geliştirilmiş C# Windows Forms (
 ![Sohbet Ekranı ve Arayüz](Screenshots/01-sohbet.png)
 
 ![Konuşma Akışı ve Kaydetme Durumu](Screenshots/02-sohbet.png)
+
+Yusuf Tuğra Deveci — 250541095
