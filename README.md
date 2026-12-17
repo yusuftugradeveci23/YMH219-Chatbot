@@ -27,3 +27,9 @@ YMH219 Nesne Tabanlı Programlama dersi için geliştirilmiş C# Windows Forms (
 
 Ad Soyad: Yusuf Tuğra Deveci  
 Öğrenci Numarası: 250541095
+
+## Bilinen Sınırlamalar / Geliştirme Notları
+- Uygulamanın çalışması için internet bağlantısı gereklidir.
+- Gemini API anahtarı kullanıcı tarafından tanımlanmalıdır.
+- API kullanım limitleri ve servis erişilebilirliği Google tarafından belirlenir.
+- Konuşma geçmişi uygulama açık olduğu sürece bellekte tutulur.
