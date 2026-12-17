@@ -148,6 +148,18 @@ namespace YMH219_Chatbot
                 }
                 return $"Yanıt JSON verisi çözümlenirken hata oluştu: {ex.Message}";
             }
+            catch (OperationCanceledException)
+    when (cancellationToken.IsCancellationRequested)
+            {
+                if (_gecmis.Count > 0 &&
+                    _gecmis[^1].Rol == "user" &&
+                    _gecmis[^1].Icerik == temizMesaj)
+                {
+                    _gecmis.RemoveAt(_gecmis.Count - 1);
+                }
+
+                throw;
+            }
             catch (Exception ex)
             {
                 if (_gecmis.Count > 0 && _gecmis[^1].Rol == "user" && _gecmis[^1].Icerik == temizMesaj)
