@@ -33,3 +33,6 @@ Ad Soyad: Yusuf Tuğra Deveci
 - Gemini API anahtarı kullanıcı tarafından tanımlanmalıdır.
 - API kullanım limitleri ve servis erişilebilirliği Google tarafından belirlenir.
 - Konuşma geçmişi uygulama açık olduğu sürece bellekte tutulur.
+
+### NuGet Paketleri
+Harici NuGet paketi kullanılmamıştır. HttpClient ve System.Text.Json, .NET 10 ile birlikte gelen kütüphanelerdir.
