@@ -1,10 +1,10 @@
 ﻿# YMH219-Chatbot
 
-YMH219 Nesne Tabanlı Programlama dersi kapsamında geliştirilmiş C# Windows Forms (.NET 10.0) sohbet uygulamasıdır. Gemini API (gemini-2.5-flash) ile HttpClient ve System.Text.Json kullanarak konuşma geçmişi (bağlam) desteğiyle çalışır.
+YMH219 Nesne Tabanlı Programlama dersi için geliştirilmiş C# Windows Forms (.NET 10.0) sohbet uygulamasıdır. Gemini API (gemini-2.5-flash) ile HttpClient ve System.Text.Json kullanarak konuşma geçmişi (bağlam) desteğiyle çalışır.
 
 ## Özellikler
 - Bağlamlı sohbet geçmişi ve geçmiş temizleme
-- async/await ile donmayan arayüz ve durum/hata bilgilendirmesi
+- async/await ile donmayan arayüz, durum bilgisi ve hata yönetimi
 - Sistem talimatı / rol değiştirme desteği
 - Konuşmayı .txt dosyasına kaydetme
 - API anahtarını .gitignore ile hariç tutulan appsettings.local.json veya GEMINI_API_KEY üzerinden okuma
@@ -16,9 +16,11 @@ YMH219 Nesne Tabanlı Programlama dersi kapsamında geliştirilmiş C# Windows F
 - .gitignore
 
 ## Kurulum ve Çalıştırma
-1. Depoyu klonlayın ve GEMINI_API_KEY ortam değişkenini ayarlayın veya proje kökünde appsettings.local.json dosyası oluşturun.
-2. Visual Studio ile açıp çalıştırın (F5) veya dotnet run komutunu kullanın.
+1. Depoyu klonlayın: git clone https://github.com/yusuftugradeveci23/YMH219-Chatbot.git
+2. GEMINI_API_KEY ortam değişkenini ayarlayın veya proje kökünde appsettings.local.json oluşturun.
+3. Visual Studio'da F5 veya dizinde dotnet run ile çalıştırın.
 
 ## Ekran Görüntüleri
-- Sohbet ekranı ve arayüz: Screenshots/01-sohbet.png
-- Konuşma akışı ve kaydetme durumu: Screenshots/02-sohbet.png
+![Sohbet Ekranı ve Arayüz](Screenshots/01-sohbet.png)
+
+![Konuşma Akışı ve Kaydetme Durumu](Screenshots/02-sohbet.png)
